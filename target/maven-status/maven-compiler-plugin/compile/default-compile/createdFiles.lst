@@ -1,0 +1,6 @@
+com\agriapp\AgriAppApplication.class
+com\agriapp\model\Plant.class
+com\agriapp\repository\PlantRepository.class
+com\agriapp\controller\PlantController.class
+com\agriapp\model\GrowthRecord.class
+com\agriapp\service\PlantService.class
