@@ -11,8 +11,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/api/detect") // ← CHANGE: "/api/detect" au lieu de "/api/detection"
-@CrossOrigin(origins = "*")
+@RequestMapping("/api/detect") 
 public class DetectionController {
 
     private final RestTemplate restTemplate;

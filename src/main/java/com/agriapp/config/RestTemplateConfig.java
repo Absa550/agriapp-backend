@@ -5,8 +5,6 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.http.client.SimpleClientHttpRequestFactory;
 import org.springframework.web.client.RestTemplate;
 
-import java.time.Duration;
-
 @Configuration
 public class RestTemplateConfig {
 
@@ -15,10 +13,10 @@ public class RestTemplateConfig {
         SimpleClientHttpRequestFactory factory = new SimpleClientHttpRequestFactory();
 
         // Timeout de connexion (30 secondes)
-        factory.setConnectTimeout(Duration.ofSeconds(30));
+        factory.setConnectTimeout(30_000);
 
         // Timeout de lecture (30 secondes)
-        factory.setReadTimeout(Duration.ofSeconds(30));
+        factory.setReadTimeout(30_000);
 
         return new RestTemplate(factory);
     }
